@@ -1,19 +1,29 @@
-# Hi, I'm Vamsi Krishna 👋
+<h1 align="center">Hi, I'm Macharla Vamsi Krishna 👋</h1>
+<p align="center"><b>Python Developer · AI Engineer</b></p>
+<p align="center">
+<a href="mailto:vamsikrishna33299@gmail.com"><img src="https://img.shields.io/badge/Email-contact-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-Python developer building web applications and AI-powered tools with Django, FastAPI and React.
+Computer Science graduate with one year of experience at Cadsys Limited, building Python automation for GIS data processing and validation.
 
-## Featured projects
+## 🚀 Featured projects
 
-**[AI Story Summarizer](https://github.com/Vamsikrishna-101/langchain-story-summarizer)**
-Summarizes long text in three lengths, using a FastAPI backend, LangChain with Google Gemini, and a React frontend.
+| Project | What it does | Built with |
+|---|---|---|
+| [AI Story Summarizer](https://github.com/Vamsikrishna-101/langchain-story-summarizer) | Summarizes long text with key points | FastAPI, LangChain, Gemini, React |
+| [Leo, AI Voice Assistant](https://github.com/Vamsikrishna-101/AI-Powered-Voice-Assistant) | Voice and text commands with a tool-calling agent | Django, Faster Whisper, LangGraph |
 
-**[Leo, AI Voice Assistant](https://github.com/Vamsikrishna-101/AI-Powered-Voice-Assistant)**
-A Django assistant that takes voice or text commands: speech recognition with Faster Whisper, weather, Wikipedia search, WhatsApp messages and notes.
+## 🛠️ Skills
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?logo=googlegemini&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-## Skills
-
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Backend:** Django, FastAPI
-- **Frontend:** React, Vite
-- **AI:** LangChain, Google Gemini API, Faster Whisper
-- **Database and tools:** SQLite, Git, GitHub
+## 🏆 Highlights
+- Second place, GenAI Project Expo, Lendi Institute of Engineering and Technology
+- B.Tech in Computer Science, CGPA 8.2/10
+- Python Essentials 1 and 2 (Cisco), Problem Solving (HackerRank)
