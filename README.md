@@ -10,6 +10,9 @@ Computer Science graduate with one year of experience at Cadsys Limited, buildin
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Document Q&A with RAG](https://github.com/Vamsikrishna-101/document-qa-rag) | Answers questions about your files, with sources | FastAPI, LangChain, Gemini |
+| [GIS Data Validator](https://github.com/Vamsikrishna-101/gis-data-validator) | Finds errors in map data | Python, Shapely |
+| [Secure PDF Repository](https://github.com/Vamsikrishna-101/secure-pdf-repository) | Private PDF storage for each user | Django, SQLite |
 | [AI Story Summarizer](https://github.com/Vamsikrishna-101/langchain-story-summarizer) | Summarizes long text with key points | FastAPI, LangChain, Gemini, React |
 | [Leo, AI Voice Assistant](https://github.com/Vamsikrishna-101/AI-Powered-Voice-Assistant) | Voice and text commands with a tool-calling agent | Django, Faster Whisper, LangGraph |
 
